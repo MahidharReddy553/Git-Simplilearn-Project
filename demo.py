@@ -1,5 +1,5 @@
 def hello_f1():
-    ("Hi from featureOne")
+    print("Hi from featureOne")
 
 
 def hello_f2():
