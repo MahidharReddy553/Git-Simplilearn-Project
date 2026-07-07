@@ -3,4 +3,4 @@ def hello_f1():
 
 
 def hello_f2():
-    pass
+    print("Namaste from featureTwo")
